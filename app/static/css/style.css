@@ -1,0 +1,31 @@
+body {
+  background-color: #f8f9fa;
+}
+
+.hero-section {
+  min-height: 280px;
+  background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+    url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+}
+
+.card-workshop {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-workshop:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.12);
+}
+
+.workshop-meta {
+  font-size: 0.95rem;
+}
+
+.badge-soft {
+  font-size: 0.82rem;
+}
+
+.table td,
+.table th {
+  vertical-align: middle;
+}
